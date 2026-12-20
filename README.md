@@ -40,5 +40,11 @@ If you're seeing this, the Docker container should be working!!
     └── testrun.py
 ```
 
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0, SPDX `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for the full terms.
+
 ## Notes:
 - Tested on MacOS 10.15.7
